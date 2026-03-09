@@ -1,0 +1,161 @@
+/*---------------------------------------------------
+GENERIC
+----------------------------------------------------*/
+
+html{
+    box-sizing: border-box;
+}
+
+*,*:before, *:after{
+    box-sizing: inherit;
+}
+
+
+/*---------------------------------------------------
+BASE
+----------------------------------------------------*/
+body{
+    background-color: white;
+    font: 18px "Raleway", sans-serif;
+    color: black;
+}
+
+
+/*---------------------------------------------------
+MISE EN PAGE
+----------------------------------------------------*/
+
+.wrapper{
+    width: 1440px;
+    margin: 0 auto;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+
+/*---------------------------------------------------
+ELEMENTS
+----------------------------------------------------*/
+
+img{
+    width: 330px;
+    height: 220px;
+}
+
+button{
+    width: 205px;
+    height: 43px;
+    border-radius: 50vh;
+    border-width: 4px;
+    border-color: #d300d7;
+    background-color: transparent;
+    color: #d300d7;
+}
+
+h1{
+    font: 900 28px "Raleway", sans-serif;
+    color: black;
+}
+
+h2{
+    font: 600 64px/110% "Raleway", sans-serif;
+    color: #d300d7;
+}
+
+h3{
+    font: 600 48px/110% "Raleway", sans-serif;
+    color: #fff;
+}
+
+.hero p{
+    font: 24px/160% "Roboto", sans-serif;
+    color: #fff;
+}
+
+.p1{
+    font: 18px/160% "Roboto", sans-serif;
+    color: #fff;
+}
+
+.p2{
+    font: 18px "Roboto", sans-serif;
+    color: black;
+}
+
+footer p{
+    font: 18px "Roboto", sans-serif;
+    color: black;
+}
+
+/*---------------------------------------------------
+COMPONENTS
+----------------------------------------------------*/
+
+/*-------------------------HEADER-------------------------*/
+
+header .wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+header li{
+    font: 600 18px "Raleway", sans-serif;
+}
+
+header a:hover{
+    color: #d300d7;
+}
+
+/*-------------------------HERO-------------------------*/
+
+.hero{
+    min-height: 650px;
+    background: url(../image/hero.jpg) no-repeat top/cover;
+}
+
+.boite{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.8);
+    border-radius: 20px;
+    max-width: 550px;
+}
+
+.hero .wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-top: 70px;
+}
+
+
+/*-------------------------CONTENU-------------------------*/
+
+.contenu{
+    background-color: #222;
+    max-height: 1000px;
+}
+
+.boite2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 800px;
+    
+    
+}
